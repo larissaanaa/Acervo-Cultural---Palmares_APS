@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Acervo Cultural de Palmares</title>
+  <style>
+    :root {
+      --marrom-principal: #4a3525;
+      --marrom-escuro: #2b1d12;
+      --marrom-suave: rgba(74, 53, 37, 0.12);
+      --fundo-areia: #efe5d8;
+      --cartao-areia-claro: rgba(251, 246, 240, 0.88);
+      --borda-areia: rgba(74, 53, 37, 0.22);
+      --texto: #2b1d12;
+      --texto-leve: #5c4636;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      color: var(--texto);
+      background:
+        radial-gradient(circle at 15% 15%, rgba(130, 102, 78, 0.16), transparent 45%),
+        radial-gradient(circle at 85% 80%, rgba(92, 70, 54, 0.14), transparent 50%),
+        var(--fundo-areia);
+    }
+
+    header {
+      text-align: center;
+      padding: 2rem 1.25rem;
+      background: linear-gradient(135deg, #3b281a, #543b28);
+      color: #fbf6f0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    }
+
+    header h1 {
+      font-size: 2rem;
+      margin-bottom: 0.3rem;
+    }
+
+    header p {
+      font-size: 0.98rem;
+      color: #e6d8c8;
+    }
+
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 3rem;
+    }
+
+    .bloco {
+      background: var(--cartao-areia-claro);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--borda-areia);
+      border-radius: 16px;
+      padding: 1.5rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 8px 22px rgba(43, 29, 18, 0.06);
+    }
+
+    h2 {
+      color: var(--marrom-escuro);
+      font-size: 1.3rem;
+      margin-bottom: 0.8rem;
+      text-align: center;
+    }
+
+    /* Vídeo centralizado */
+    .video-box {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    .video-ratio {
+      position: relative;
+      padding-bottom: 56.25%;
+      height: 0;
+      overflow: hidden;
+      border-radius: 12px;
+      border: 1px solid var(--borda-areia);
+      background: var(--marrom-suave);
+    }
+
+    .video-ratio iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .credito-video {
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--texto-leve);
+      margin-top: 0.55rem;
+    }
+
+    .credito-video a {
+      color: var(--marrom-principal);
+      font-weight: 600;
+    }
+
+    /* Poetas */
+    .grid-poetas {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.2rem;
+      margin-top: 1rem;
+    }
+
+    .card-poeta {
+      background: #fdfaf6;
+      border: 1px solid var(--borda-areia);
+      border-radius: 14px;
+      padding: 1.15rem;
+    }
+
+    .topo-poeta {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .foto {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--marrom-principal);
+      background: var(--marrom-suave);
+      flex-shrink: 0;
+    }
+
+    .nome {
+      font-weight: 700;
+      color: var(--marrom-escuro);
+      font-size: 1.02rem;
+    }
+
+    .info-curta {
+      font-size: 0.84rem;
+      color: var(--texto-leve);
+    }
+
+    .obras-lista {
+      margin-top: 0.5rem;
+      padding-left: 1.1rem;
+      font-size: 0.9rem;
+      color: var(--texto);
+    }
+
+    .obras-lista li {
+      margin-bottom: 0.25rem;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.84rem;
+      color: var(--texto-leve);
+      padding-bottom: 1.5rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Acervo Cultural de Palmares</h1>
+    <p>Memória, preservação e acesso digital da literatura</p>
+  </header>
+
+  <main class="container">
+
+    <!-- Vídeo centralizado -->
+    <section class="bloco">
+      <h2>História e Poetas de Palmares</h2>
+      <div class="video-box">
+        <div class="video-ratio">
+          <iframe
+            src="https://www.youtube.com/embed/3ODx1YlnrJg"
+            title="Porque Palmares é Conhecida Como Terra dos Poetas ? — Gazeta de Palmares"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+          </iframe>
+        </div>
+        <p class="credito-video">
+          Vídeo: Canal Gazeta de Palmares (com Vilmar Carvalho) —
+          <a href="https://www.youtube.com/watch?v=3ODx1YlnrJg" target="_blank" rel="noopener noreferrer">abrir no YouTube</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- Poetas palmarenses e suas obras -->
+    <section class="bloco">
+      <h2>Escritores Palmarenses e Algumas Obras</h2>
+      <p class="info-curta" style="text-align: center; max-width: 650px; margin: 0 auto 1rem;">
+        Espaço ilustrativo para conhecer nomes ligados à tradição literária de Palmares e despertar a curiosidade de explorar mais registros depois.
+      </p>
+
+      <div class="grid-poetas">
+        <article class="card-poeta">
+          <div class="topo-poeta">
+            <img class="foto" src="ascenso ferreira4.jpg" alt="Ascenso Ferreira" onerror="this.src='https://via.placeholder.com/60/4a3525/fbf6f0?text=AF'" />
+            <div>
+              <div class="nome">Ascenso Ferreira</div>
+              <div class="info-curta">Poeta palmarense • Poesia e modernismo</div>
+            </div>
+          </div>
+          <p class="info-curta"><strong>Obras e livros:</strong></p>
+          <ul class="obras-lista">
+            <li>Catimbó</li>
+            <li>Cana Caiana</li>
+            <li>Poemas reunidos</li>
+          </ul>
+        </article>
+
+        <article class="card-poeta">
+          <div class="topo-poeta">
+            <img class="foto" src="Hermilo Borda Filho.jpeg" alt="Hermilo Borda Filho" onerror="this.src='https://via.placeholder.com/60/4a3525/fbf6f0?text=P2'" />
+            <div>
+              <div class="nome">Hermilo Borda Filho</div>
+              <div class="info-curta">Escritor Palmarense • Cronista, Dramaturgo</div>
+            </div>
+          </div>
+          <p class="info-curta"><strong>Obras e livros:</strong></p>
+          <ul class="obras-lista">
+            <li>Os Caminhos da Solidão</li>
+            <li>Sol das Almas</li>
+          </ul>
+        </article>
+
+        <article class="card-poeta">
+          <div class="topo-poeta">
+            <img class="foto" src="Artur Griz.jpg" alt="Artur Griz" onerror="this.src='https://via.placeholder.com/60/4a3525/fbf6f0?text=P3'" />
+            <div>
+              <div class="nome">Artur Griz</div>
+              <div class="info-curta">Escritor Palmarense • Poeta, Jornalista Pernambucano</div>
+            </div>
+          </div>
+          <p class="info-curta"><strong>Obras e livros:</strong></p>
+          <ul class="obras-lista">
+            <li>Vultos de Palmares desaparecidos</li>
+            <li>Pelejas e desafios</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    Acervo Cultural de Palmares • Ana Karla e Ana Larissa
+  </footer>
+
+</body>
+</html>
